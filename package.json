@@ -1,8 +1,16 @@
 {
   "name": "@turbowarp/startaudiocontext",
   "version": "1.0.0",
-  "description": "",
+  "description": "Start and resume an audio context",
   "main": "index.js",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/TurboWarp/startaudiocontext.git"
+  },
+  "bugs": {
+    "url": "https://github.com/TurboWarp/startaudiocontext/issues"
+  },
+  "homepage": "https://github.com/TurboWarp/startaudiocontext#readme",
   "author": "GarboMuffin",
   "license": "MIT"
 }
